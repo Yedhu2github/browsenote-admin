@@ -1,0 +1,27 @@
+{
+  "last_run_date": "2026-04-18",
+  "batches": {
+    "topic:ai-news": "2026-04-18",
+    "topic:competitive-intel": "2026-04-18",
+    "topic:data-science": "2026-04-18",
+    "topic:local-ai": "2026-04-18",
+    "topic:open-source": "2026-04-18",
+    "topic:privacy": "2026-04-18",
+    "topic:product": "2026-04-18",
+    "topic:productivity": "2026-04-18",
+    "topic:research": "2026-04-18",
+    "topic:security": "2026-04-18",
+    "topic:tutorials": "2026-04-18",
+    "topic:web3": "2026-04-18",
+    "topic:webgpu": "2026-04-18",
+    "niche:academics": "2026-04-18",
+    "niche:crypto": "2026-04-18",
+    "niche:cybersecurity": "2026-04-18",
+    "niche:executives": "2026-04-18",
+    "niche:finance": "2026-04-18",
+    "niche:healthcare": "2026-04-18",
+    "niche:journalism": "2026-04-18",
+    "niche:legal": "2026-04-18",
+    "niche:startups": "2026-04-18"
+  }
+}

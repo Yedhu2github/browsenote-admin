@@ -1,0 +1,7 @@
+expect << 'EOD'
+spawn /opt/homebrew/bin/node --no-warnings=DEP0040 /opt/homebrew/bin/gemini
+expect ">"
+send "/telegram auto\r"
+expect ">"
+send "/quit\r"
+EOD

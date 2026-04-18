@@ -1,0 +1,8 @@
+{
+  "hooksConfig": {
+    "notifications": true
+  },
+  "general": {
+    "enableNotifications": true
+  }
+}

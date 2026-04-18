@@ -1,0 +1,203 @@
+### Blog Generation Sync APIs Testing
+
+@baseUrl = http://localhost:3000/api/blog-generation
+
+### --- SYNC OPERATIONS ---
+
+# Pre-Sync (DB -> Local)
+POST {{baseUrl}}/sync
+Content-Type: application/json
+
+{
+  "action": "pre-sync"
+}
+
+###
+
+# Final Sync (Local -> DB)
+POST {{baseUrl}}/sync
+Content-Type: application/json
+
+{
+  "action": "final-sync"
+}
+
+###
+
+# Log Update Local
+POST {{baseUrl}}/sync
+Content-Type: application/json
+
+{
+  "action": "log-update"
+}
+
+
+### --- BLOGS ---
+
+# Get all blogs
+GET {{baseUrl}}/blogs
+
+###
+
+# Get blogs by category
+GET {{baseUrl}}/blogs?category=productivity
+
+###
+
+# Get specific blog
+GET {{baseUrl}}/blogs?category=product_update&title=introducing-browsenote
+
+###
+
+# Create a blog
+POST {{baseUrl}}/blogs
+Content-Type: application/json
+
+{
+  "category": "test-category",
+  "title": "test-blog",
+  "content": "# Test Blog\nThis is a test blog content.",
+  "is_final": false
+}
+
+###
+
+# Update a blog
+PUT {{baseUrl}}/blogs
+Content-Type: application/json
+
+{
+  "category": "test-category",
+  "title": "test-blog",
+  "content": "# Test Blog Updated\nThis is updated test blog content.",
+  "is_final": true
+}
+
+###
+
+# Delete a blog
+DELETE {{baseUrl}}/blogs?category=test-category&title=test-blog
+
+
+### --- NICHE ---
+
+# Get all niches
+GET {{baseUrl}}/niche
+
+###
+
+# Get specific niche with updates
+GET {{baseUrl}}/niche?name=academics
+
+###
+
+# Create a niche
+POST {{baseUrl}}/niche
+Content-Type: application/json
+
+{
+  "name": "test-niche",
+  "content": "Test niche description."
+}
+
+###
+
+# Create a niche update
+POST {{baseUrl}}/niche
+Content-Type: application/json
+
+{
+  "name": "test-niche",
+  "type": "update",
+  "date": "2026-04-10",
+  "content": "Test niche update content."
+}
+
+###
+
+# Update a niche
+PUT {{baseUrl}}/niche
+Content-Type: application/json
+
+{
+  "name": "test-niche",
+  "content": "Updated test niche description."
+}
+
+###
+
+# Delete a niche update
+DELETE {{baseUrl}}/niche?name=test-niche&date=2026-04-10
+
+###
+
+# Delete a niche
+DELETE {{baseUrl}}/niche?name=test-niche
+
+
+### --- TOPICS ---
+
+# Get all topics
+GET {{baseUrl}}/topics
+
+###
+
+# Get specific topic with updates
+GET {{baseUrl}}/topics?name=ai-news
+
+###
+
+# Create a topic
+POST {{baseUrl}}/topics
+Content-Type: application/json
+
+{
+  "name": "test-topic",
+  "content": "Test topic description."
+}
+
+###
+
+# Create a topic update
+POST {{baseUrl}}/topics
+Content-Type: application/json
+
+{
+  "name": "test-topic",
+  "type": "update",
+  "date": "2026-04-10",
+  "content": "Test topic update content."
+}
+
+###
+
+# Delete a topic
+DELETE {{baseUrl}}/topics?name=test-topic
+
+
+### --- SEEDS & SPROUTS ---
+
+# Get all seeds
+GET {{baseUrl}}/seeds
+
+###
+
+# Get all sprouts
+GET {{baseUrl}}/sprouts
+
+###
+
+# Create a seed
+POST {{baseUrl}}/seeds
+Content-Type: application/json
+
+{
+  "title": "test-seed",
+  "content": "Test seed content."
+}
+
+###
+
+# Delete a seed
+DELETE {{baseUrl}}/seeds?title=test-seed
